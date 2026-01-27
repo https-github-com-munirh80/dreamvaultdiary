@@ -704,7 +704,9 @@ const DreamDetailPage = () => {
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
-    fetchDream();
+    if (id && id !== "new") {
+      fetchDream();
+    }
   }, [id]);
 
   const fetchDream = async () => {
