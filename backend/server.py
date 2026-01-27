@@ -260,7 +260,7 @@ async def generate_insight(dream_id: str, user_id: str = Depends(get_current_use
 Analyze dreams with wisdom and insight, offering meaningful interpretations that help the dreamer understand their subconscious mind.
 Keep your analysis concise but profound - around 150-200 words. 
 Focus on key symbols, emotions, and potential meanings. Be encouraging and insightful."""
-        ).with_model("anthropic", "claude-sonnet-4-5-20250929")
+        ).with_model("openai", "gpt-4o")
         
         prompt = f"""Analyze this dream:
 Title: {dream['title']}
