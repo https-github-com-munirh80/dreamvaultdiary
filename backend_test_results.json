@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-01-27T16:03:27.740196",
+  "timestamp": "2026-01-27T16:03:50.711785",
   "total_tests": 28,
-  "passed_tests": 26,
-  "success_rate": 92.85714285714286,
+  "passed_tests": 27,
+  "success_rate": 96.42857142857143,
   "test_details": [
     {
       "test": "API Root",
@@ -16,11 +16,6 @@
     },
     {
       "test": "User Login",
-      "success": false,
-      "details": "Status: 401, Expected: 200, Response: {'detail': 'Invalid credentials'}"
-    },
-    {
-      "test": "User Registration",
       "success": true,
       "details": "Status: 200"
     },
@@ -100,7 +95,7 @@
       "details": ""
     },
     {
-      "test": "Get Calendar Data",
+      "test": "Get Calendar Data (Current)",
       "success": true,
       "details": "Status: 200"
     },
@@ -118,6 +113,11 @@
       "test": "Calendar - days field",
       "success": true,
       "details": ""
+    },
+    {
+      "test": "Get Calendar 2026/1",
+      "success": true,
+      "details": "Status: 200"
     },
     {
       "test": "Get Profile",
