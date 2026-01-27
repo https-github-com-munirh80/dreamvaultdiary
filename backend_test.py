@@ -85,11 +85,11 @@ class DreamVaultAPITester:
         """Test user registration"""
         print("\n🔍 Testing User Registration...")
         
-        # Test with provided credentials
+        # Test with provided credentials from review request
         user_data = {
-            "email": "dreamer@test.com",
-            "password": "dream123",
-            "name": "Dream Tester"
+            "email": "apktest@test.com",
+            "password": "test123456",
+            "name": "APK Tester"
         }
         
         response = self.run_test("User Registration", "POST", "auth/register", 200, user_data)
