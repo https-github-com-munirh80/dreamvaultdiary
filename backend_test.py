@@ -106,8 +106,8 @@ class DreamVaultAPITester:
         print("\n🔍 Testing User Login...")
         
         login_data = {
-            "email": "dreamer@test.com", 
-            "password": "dream123"
+            "email": "apktest@test.com", 
+            "password": "test123456"
         }
         
         response = self.run_test("User Login", "POST", "auth/login", 200, login_data)
