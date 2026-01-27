@@ -1,0 +1,199 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Dream Vault",
+      "vibe": "Mystical, Ethereal, Introspective, Deep",
+      "archetype": "The Magician / The Explorer",
+      "theme_mode": "dark"
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "default": "#0a0a1a",
+          "gradient": "linear-gradient(to bottom, #0a0a1a, #1a1a2e)"
+        },
+        "surface": {
+          "glass": "rgba(255, 255, 255, 0.03)",
+          "glass_hover": "rgba(255, 255, 255, 0.07)",
+          "glass_active": "rgba(255, 255, 255, 0.1)",
+          "card": "#111122"
+        },
+        "primary": {
+          "main": "#a855f7",
+          "glow": "0 0 20px rgba(168, 85, 247, 0.5)",
+          "gradient": "linear-gradient(135deg, #a855f7 0%, #7c3aed 100%)"
+        },
+        "secondary": {
+          "main": "#00ffff",
+          "glow": "0 0 15px rgba(0, 255, 255, 0.4)",
+          "text": "#22d3ee"
+        },
+        "text": {
+          "primary": "#f8fafc",
+          "secondary": "#94a3b8",
+          "muted": "#64748b",
+          "accent": "#e2e8f0"
+        },
+        "status": {
+          "success": "#10b981",
+          "error": "#ef4444",
+          "warning": "#f59e0b",
+          "info": "#3b82f6"
+        },
+        "border": {
+          "subtle": "rgba(255, 255, 255, 0.08)",
+          "highlight": "rgba(168, 85, 247, 0.3)"
+        }
+      },
+      "tailwind_config_extension": {
+        "colors": {
+          "dream-bg": "#0a0a1a",
+          "dream-card": "rgba(255, 255, 255, 0.03)",
+          "dream-purple": "#a855f7",
+          "dream-cyan": "#00ffff"
+        }
+      }
+    },
+    "typography": {
+      "fonts": {
+        "heading": "Cormorant Garamond, serif",
+        "body": "Manrope, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-6xl font-bold tracking-tight leading-none",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-medium",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed text-slate-300",
+        "caption": "text-sm text-slate-400 uppercase tracking-widest"
+      },
+      "usage": {
+        "headings": "Use Cormorant Garamond for all H1-H3. Italicize key emotional words for emphasis.",
+        "body": "Use Manrope for all UI text, inputs, and long-form journal entries."
+      }
+    },
+    "layout": {
+      "spacing": {
+        "container_padding": "p-6 md:p-8 lg:p-12",
+        "section_gap": "gap-8 md:gap-12",
+        "element_gap": "gap-4"
+      },
+      "radius": {
+        "card": "rounded-2xl",
+        "button": "rounded-full",
+        "input": "rounded-xl"
+      },
+      "grid_strategy": "Mobile-first single column. Dashboard uses bento-grid style (col-span-1 vs col-span-2) for stats."
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white shadow-[0_0_20px_rgba(168,85,247,0.3)] transition-all duration-300 hover:scale-105 active:scale-95 font-medium tracking-wide",
+        "secondary": "bg-white/5 hover:bg-white/10 border border-white/10 text-white backdrop-blur-sm transition-all duration-300",
+        "ghost": "text-slate-400 hover:text-white hover:bg-white/5 transition-colors",
+        "floating_action": "fixed bottom-24 right-6 h-14 w-14 rounded-full bg-cyan-400 text-black shadow-[0_0_30px_rgba(0,255,255,0.4)] flex items-center justify-center z-50 hover:rotate-90 transition-transform"
+      },
+      "cards": {
+        "glass": "bg-[#111122]/60 backdrop-blur-xl border border-white/5 shadow-xl hover:border-purple-500/30 transition-colors duration-300",
+        "active": "bg-purple-900/20 border-purple-500/50 shadow-[0_0_30px_rgba(168,85,247,0.15)]"
+      },
+      "inputs": {
+        "default": "bg-black/20 border-white/10 focus:border-purple-500/50 focus:ring-purple-500/20 text-white placeholder:text-slate-600 backdrop-blur-sm h-12"
+      },
+      "navigation": {
+        "bottom_bar": "fixed bottom-0 left-0 right-0 h-20 bg-[#0a0a1a]/80 backdrop-blur-2xl border-t border-white/5 flex justify-around items-center z-40 pb-2"
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": "backdrop-blur-xl bg-white/5 border border-white/10",
+      "gradients": {
+        "mystical": "bg-gradient-to-br from-purple-900/20 via-transparent to-cyan-900/20",
+        "text_gradient": "bg-clip-text text-transparent bg-gradient-to-r from-purple-300 to-cyan-300"
+      },
+      "shadows": {
+        "glow": "shadow-[0_0_40px_-10px_rgba(168,85,247,0.3)]",
+        "neon": "drop-shadow-[0_0_10px_rgba(0,255,255,0.5)]"
+      },
+      "background_effects": {
+        "stars": "Use a fixed canvas or div with CSS radial-gradients for stars that twinkle (opacity animation).",
+        "noise": "Overlay a fixed opacity-5 noise texture to reduce banding in dark gradients."
+      }
+    },
+    "motion": {
+      "transitions": {
+        "page": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.4, ease: 'easeOut' }}",
+        "card_hover": "whileHover={{ y: -5, scale: 1.02 }} transition={{ type: 'spring', stiffness: 300 }}"
+      },
+      "micro_interactions": {
+        "button_click": "whileTap={{ scale: 0.95 }}",
+        "icon_pulse": "animate={{ scale: [1, 1.1, 1], opacity: [0.7, 1, 0.7] }} transition={{ repeat: Infinity, duration: 2 }}"
+      }
+    },
+    "assets": {
+      "images": {
+        "backgrounds": [
+          {
+            "url": "https://images.unsplash.com/photo-1579398707644-ff84b1e6931f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxkZWVwJTIwc3BhY2UlMjBuZWJ1bGElMjBzdGFycyUyMGJhY2tncm91bmQlMjBkYXJrJTIwcHVycGxlJTIwYmx1ZXxlbnwwfHx8fDE3Njk1MjgyMDV8MA&ixlib=rb-4.1.0&q=85",
+            "alt": "Deep purple starry sky",
+            "usage": "Hero Section Background"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1710270822096-ccfa274be004?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwyfHxkZWVwJTIwc3BhY2UlMjBuZWJ1bGElMjBzdGFycyUyMGJhY2tncm91bmQlMjBkYXJrJTIwcHVycGxlJTIwYmx1ZXxlbnwwfHx8fDE3Njk1MjgyMDV8MA&ixlib=rb-4.1.0&q=85",
+            "alt": "Galaxy Cluster",
+            "usage": "Dashboard Header Background"
+          }
+        ],
+        "themes": [
+          {
+            "url": "https://images.unsplash.com/photo-1598576549230-89e217b337d3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwxfHxkcmVhbSUyMGZseWluZyUyMGZhbGxpbmclMjB3YXRlciUyMGZpcmUlMjBjaGFzZSUyMGFic3RyYWN0JTIwYXJ0fGVufDB8fHx8MTc2OTUyODIwN3ww&ixlib=rb-4.1.0&q=85",
+            "alt": "Fire/Campfire",
+            "usage": "Nightmare/Intense Dream Card"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1715627341600-7c260b05aae6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwyfHxkZWVwJTIwc3BhY2UlMjBuZWJ1bGElMjBzdGFycyUyMGJhY2tncm91bmQlMjBkYXJrJTIwcHVycGxlJTIwYmx1ZXxlbnwwfHx8fDE3Njk1MjgyMDV8MA&ixlib=rb-4.1.0&q=85",
+            "alt": "Fish/Water",
+            "usage": "Calm/Water Dream Card"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1486896427952-71586fb5976a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwxfHxteXN0aWNhbCUyMG1vb24lMjBwaGFzZXMlMjBjcnlzdGFscyUyMGNsb3VkcyUyMGFic3RyYWN0JTIwZGFya3xlbnwwfHx8fDE3Njk1MjgyMTB8MA&ixlib=rb-4.1.0&q=85",
+            "alt": "Full Moon",
+            "usage": "Lucid Dream Indicator"
+          }
+        ]
+      },
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px for elegance. Use 'Moon', 'Stars', 'CloudRain', 'Sparkles', 'Brain', 'BookOpen' icons."
+      }
+    },
+    "accessibility": {
+      "contrast": "Ensure text is #f8fafc (slate-50) or #e2e8f0 (slate-200) on dark backgrounds. Avoid dark grey text.",
+      "focus": "Visible purple ring offset-2 on focus-visible.",
+      "reduced_motion": "Respect prefers-reduced-motion by disabling parallax and heavy transitions."
+    }
+  },
+  "implementation_guide": {
+    "steps": [
+      "1. Install fonts: Add Cormorant Garamond and Manrope from Google Fonts to index.css.",
+      "2. Configure Tailwind: Add custom colors (dream-bg, dream-purple, dream-cyan) and animations in tailwind.config.js.",
+      "3. Create Layout: Build the 'StarryBackground' component and 'BottomNav' component.",
+      "4. Build UI Kit: Create 'GlassCard', 'MysticalButton', 'DreamInput' components.",
+      "5. Develop Pages: Implement Landing, Dashboard, Journal, Entry, Profile using the UI kit."
+    ],
+    "starry_background_css": ".stars { background: transparent; } .stars::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: radial-gradient(2px 2px at 20px 30px, #eee, rgba(0,0,0,0)), radial-gradient(2px 2px at 40px 70px, #fff, rgba(0,0,0,0)), radial-gradient(2px 2px at 50px 160px, #ddd, rgba(0,0,0,0)), radial-gradient(2px 2px at 90px 40px, #fff, rgba(0,0,0,0)); background-repeat: repeat; background-size: 200px 200px; animation: twinkle 4s infinite; opacity: 0.5; } @keyframes twinkle { 0% { opacity: 0.5; transform: translateY(0); } 50% { opacity: 0.8; } 100% { opacity: 0.5; transform: translateY(-20px); } }"
+  },
+  "universal_guidelines": {
+    "do_not": [
+      "Do not use solid white backgrounds.",
+      "Do not use default blue links.",
+      "Do not use sharp corners (unless specific intent).",
+      "Do not clutter the interface; use negative space."
+    ],
+    "must_do": [
+      "Use glassmorphism for all containers.",
+      "Use gradients for primary actions.",
+      "Ensure touch targets are at least 44px.",
+      "Add data-testid to all interactive elements."
+    ]
+  }
+}
