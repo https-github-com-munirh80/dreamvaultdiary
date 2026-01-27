@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-01-27T16:03:04.152385",
-  "total_tests": 27,
+  "timestamp": "2026-01-27T16:03:27.740196",
+  "total_tests": 28,
   "passed_tests": 26,
-  "success_rate": 96.29629629629629,
+  "success_rate": 92.85714285714286,
   "test_details": [
     {
       "test": "API Root",
@@ -16,6 +16,11 @@
     },
     {
       "test": "User Login",
+      "success": false,
+      "details": "Status: 401, Expected: 200, Response: {'detail': 'Invalid credentials'}"
+    },
+    {
+      "test": "User Registration",
       "success": true,
       "details": "Status: 200"
     },
