@@ -44,8 +44,8 @@ import {
   LogOut,
 } from 'lucide-react-native';
 
-// API Configuration
-const API_URL = 'https://luciddreams-1.preview.emergentagent.com/api';
+// API Configuration - Use environment variable or fallback to preview URL
+const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://luciddreams-1.preview.emergentagent.com/api';
 
 // Theme Colors
 const COLORS = {
