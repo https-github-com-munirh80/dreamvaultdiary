@@ -1,0 +1,148 @@
+{
+  "timestamp": "2026-01-27T15:43:36.343483",
+  "total_tests": 28,
+  "passed_tests": 25,
+  "success_rate": 89.28571428571429,
+  "test_details": [
+    {
+      "test": "API Root",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Health Check",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "User Login",
+      "success": false,
+      "details": "Status: 401, Expected: 200, Response: {'detail': 'Invalid credentials'}"
+    },
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Create Dream",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get All Dreams",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Dream by ID",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Update Dream",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Generate AI Insight",
+      "success": false,
+      "details": "Status: 520, Expected: 200, Response: {'detail': \"Failed to generate insight: Failed to generate chat completion: litellm.AuthenticationError: AuthenticationError: OpenAIException - key not allowed to access model. This key can only access models=['gpt-4', 'gpt-4.1', 'gpt-4.1-mini', 'gpt-4.1-nano', 'gpt-4o', 'gpt-4o-mini', 'gpt-4.1-2025-04-14', 'o1', 'o1-pro', 'o1-mini', 'gpt-5.1', 'o3-pro', 'o3', 'o4-mini', 'o3-mini', 'gpt-image-1', 'gemini/gemini-2.5-pro', 'gemini/gemini-pro', 'gemini/gemini-1.5-pro', 'gemini/gemini-2.5-flash', 'gemini/gemini-2.0-flash', 'gemini/gemini-2.0-flash-lite', 'gemini/gemini-2.0-flash-preview-image-generation', 'gemini/gemini-1.5-flash', 'dall-e-3', 'dall-e-2', 'gemini/gemini-3-pro-preview', 'gemini/gemini-3-pro-image-preview', 'gpt-5.2', 'gpt-5-mini', 'gpt-5', 'gpt-5-nano', 'gemini/gemini-2.5-flash-image-preview', 'tts-1', 'tts-1-hd', 'whisper-1', 'gemini/gemini-3-flash-preview', 'gpt-image-1.5']. Tried to access claude-sonnet-4-5-20250929\"}"
+    },
+    {
+      "test": "Delete Dream",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Verify Dream Deleted",
+      "success": true,
+      "details": "Status: 404"
+    },
+    {
+      "test": "Get User Stats",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Stats - total_dreams field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Stats - lucid_dreams field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Stats - current_streak field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Stats - longest_streak field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Stats - themes_count field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Stats - tags_count field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Calendar Data",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Calendar - year field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Calendar - month field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Calendar - days field",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Profile",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Update Profile",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Invalid Endpoint",
+      "success": true,
+      "details": "Status: 404"
+    },
+    {
+      "test": "Unauthorized Access",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Response: {'detail': 'Not authenticated'}"
+    },
+    {
+      "test": "Invalid Dream ID",
+      "success": true,
+      "details": "Status: 404"
+    }
+  ]
+}
