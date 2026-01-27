@@ -482,8 +482,9 @@ const JournalPage = () => {
 // Dream Entry/Edit Page
 const DreamEntryPage = () => {
   const navigate = useNavigate();
+  const location = useLocation();
   const { id } = useParams();
-  const isNew = id === "new";
+  const isNew = !id || id === "new" || location.pathname === "/journal/new";
 
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
@@ -493,10 +494,11 @@ const DreamEntryPage = () => {
   const [tags, setTags] = useState([]);
   const [tagInput, setTagInput] = useState("");
   const [saving, setSaving] = useState(false);
-  const [loading, setLoading] = useState(!isNew);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    if (!isNew) {
+    if (!isNew && id) {
+      setLoading(true);
       fetchDream();
     }
   }, [id, isNew]);
