@@ -200,11 +200,12 @@ class DreamVaultAPITester:
         """Test calendar endpoint"""
         print("\n🔍 Testing Calendar Endpoint...")
         
+        # Test current month
         current_date = datetime.now()
         year = current_date.year
         month = current_date.month
         
-        response = self.run_test("Get Calendar Data", "GET", f"calendar/{year}/{month}", 200)
+        response = self.run_test("Get Calendar Data (Current)", "GET", f"calendar/{year}/{month}", 200)
         
         if response:
             expected_fields = ['year', 'month', 'days']
@@ -214,7 +215,10 @@ class DreamVaultAPITester:
                 else:
                     self.log_test(f"Calendar - {field} field", True)
         
-        return response is not None
+        # Test specific calendar endpoint from review request
+        response_2026 = self.run_test("Get Calendar 2026/1", "GET", "calendar/2026/1", 200)
+        
+        return response is not None and response_2026 is not None
 
     def test_profile_endpoints(self):
         """Test profile endpoints"""
